@@ -1,0 +1,11 @@
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\bin\Debug\net8.0\LeetCodeSolutions.deps.json
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\bin\Debug\net8.0\LeetCodeSolutions.dll
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\bin\Debug\net8.0\LeetCodeSolutions.pdb
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\obj\Debug\net8.0\LeetCodeSolutions.GeneratedMSBuildEditorConfig.editorconfig
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\obj\Debug\net8.0\LeetCodeSolutions.AssemblyInfoInputs.cache
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\obj\Debug\net8.0\LeetCodeSolutions.AssemblyInfo.cs
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\obj\Debug\net8.0\LeetCodeSolutions.csproj.CoreCompileInputs.cache
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\obj\Debug\net8.0\LeetCodeSolutions.dll
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\obj\Debug\net8.0\refint\LeetCodeSolutions.dll
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\obj\Debug\net8.0\LeetCodeSolutions.pdb
+D:\CodingProjects\CSharp\Vanilla\LeetCode\src\LeetCodeSolutions\obj\Debug\net8.0\ref\LeetCodeSolutions.dll
